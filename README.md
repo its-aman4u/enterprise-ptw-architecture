@@ -40,7 +40,7 @@ As the Systems Architect, I designed the frontend interface to prioritize **Safe
 - **Operational Registry:** A high-density data table allowing safety officers to scan permit types, contractor IDs, and physical zones.
 - **Action Workflow:** Integrated 'Approve/Reject' micro-interactions directly within the registry to streamline the review process for pending permits.
 
-*The UI prototypes are maintained in my professional design workspace and can be demonstrated upon request.*
+*![PTW Dashboard UI Mockup](ui_mockup/ptw_dashboard_mockup.png)*
 
 ---
 
